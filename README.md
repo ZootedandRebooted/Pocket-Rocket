@@ -1,0 +1,45 @@
+<p align="center">
+  <img src="assets/grid.png" width="720" alt="Pocket Rocket Grid with the four-bar City Lights drum, bass and keys pattern">
+</p>
+
+# Pocket Rocket for Brick Pro
+
+**Small machine. Big beats.** A portable beatmaking workstation for the TrimUI Brick Pro, built by WaveGod / TechMasterFlex.
+
+[Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
+
+## Make the whole beat on the handheld
+
+- **Chop.** Import your own audio over local Wi-Fi, trim and slice it, then send the chops to pads.
+- **Build.** Draw notes or record them live in Grid. Use Auto Insert for drum patterns or play one of 30 factory instruments made by WaveGod.
+- **Arrange and mix.** Place sequences on a timeline, then shape the track with faders and effects.
+- **Share.** Export a stereo WAV or aligned WAV stems. On the tested device, you can also mirror the screen and record video with direct app audio.
+
+Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain the app's implementation source.
+
+## Screenshots
+
+Real Pocket Rocket captures from the Brick Pro, using test and demo projects.
+
+| Sample Edit | Grid |
+| :---: | :---: |
+| <img src="assets/sample-edit.png" width="460" alt="Sample Edit: waveform, slice and pad controls"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
+
+| Arranger | Mixer |
+| :---: | :---: |
+| <img src="assets/arranger.png" width="460" alt="Arranger: color-coded drum, bass and keys clips across a song"> | <img src="assets/mixer.png" width="460" alt="Mixer: pad channels, faders, pan and master"> |
+
+| Home menu | Export |
+| :---: | :---: |
+| <img src="assets/menu.png" width="460" alt="Main menu with eight tiles including Instruments and Projects"> | <img src="assets/export.png" width="460" alt="Export screen for stereo WAV and stems"> |
+
+## Install
+
+1. **Back up your SD card first.** The preview was tested on a TrimUI Brick Pro running Knulli. This is an app, not firmware.
+2. On [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases), use the named **Pocket Rocket** ZIP under Assets when available, not GitHub's automatic “Source code” links.
+3. Unzip it. Merge its `roms` folder onto the root of your SD card, without deleting any existing folders. If you're already running Pocket Rocket, keep your current build and project backups rather than overwriting them with this preview.
+4. Safely eject the card, put it back in the Brick Pro, and open **Ports → Pocket Rocket**.
+
+[Read the full install guide](INSTALL.md)
+
+Pocket Rocket is an independent project. It is not affiliated with or endorsed by TRIMUI, Akai Professional, or inMusic.
