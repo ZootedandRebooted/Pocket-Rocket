@@ -15,7 +15,7 @@
 - **Arrange and mix.** Place sequences on a timeline, then shape the track with faders and effects.
 - **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
 
-Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain the app's implementation source.
+Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain Pocket Rocket’s implementation source.
 
 ## Screenshots
 
