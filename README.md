@@ -6,7 +6,7 @@
 
 **Small machine. Big beats.** A portable beatmaking workstation for the TrimUI Brick Pro, built by WaveGod / TechMasterFlex.
 
-[Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
+[Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases) · [Color quick-start guide (PDF)](Pocket-Rocket-Quick-Start.pdf) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
 
 ## Make the whole beat on the handheld
 
