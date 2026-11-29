@@ -48,3 +48,7 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 [Read the full install guide](INSTALL.md)
 
 Pocket Rocket is an independent project. It is not affiliated with or endorsed by TRIMUI, Akai Professional, or inMusic.
+
+## Support
+
+Having a problem or found a bug? Email us at [admin@thesoundfactorynj.com](mailto:admin@thesoundfactorynj.com).
