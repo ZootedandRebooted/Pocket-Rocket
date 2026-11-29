@@ -17,6 +17,8 @@
 
 Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain Pocket Rocket’s implementation source.
 
+**Screen share wirelessly.** Open Screen Mirror on the Brick and scan the QR code. Tap **Enable audio** in the browser to hear Pocket Rocket playback. The viewer has no microphone access or remote controls.
+
 ## Screenshots
 
 Pocket Rocket screens from test and demo projects. The QR codes shown are examples, not active sessions.
