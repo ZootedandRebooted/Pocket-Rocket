@@ -14,6 +14,10 @@
 3. Safely eject the card, put it back into the Brick Pro, then enter **Ports → Pocket Rocket**.
 4. In **Instruments**, press **Y** to preview a sound and **A** to add it. Or start in **Sample Edit** with one of your own audio files.
 
+## Updating an existing install
+
+Save and quit Pocket Rocket, then back up your card. Merge the new ZIP’s `roms` folder at the root, replacing only matching Pocket Rocket files. Do not delete the card’s Projects or Samples folders. On the Brick, hold **L1** in Grid or Arranger to see the new controls. Choose **Projects → Import Sample** to import wirelessly.
+
 ## Compatibility and limits
 
 Keep an untouched copy of older projects. Save any migrated project as a new copy. WAV stems are separate tracks from your Pocket Rocket song, not AI source separation. Procket Share is not included in this Brick Pro download.

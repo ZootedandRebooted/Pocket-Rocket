@@ -10,9 +10,9 @@
 
 ## Make the whole beat on the handheld
 
-- **Chop.** Import your own audio wirelessly, trim and slice it, then send the chops to pads.
-- **Build.** Draw notes or record them live in Grid. Use Auto Insert for drum patterns or play one of 30 factory instruments made by WaveGod.
-- **Arrange and mix.** Place sequences on a timeline, then shape the track with faders and effects.
+- **Chop.** Import your own audio wirelessly, trim and slice it, then send the chops to pads. Start in Sample Edit or choose **Projects → Import Sample**.
+- **Build.** Draw or record in Grid. Hold **L1** to copy and paste notes, manage sequences, or fill a drum pad with Auto Insert. Play one of 30 factory instruments made by WaveGod.
+- **Arrange and mix.** Place sequences and record drums or instruments directly in Arranger. Tap **L1/R1** to audition, or to record during playback with overdub on. Then mix with faders and effects.
 - **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
 
 Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain Pocket Rocket’s implementation source.
