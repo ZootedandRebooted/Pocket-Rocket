@@ -25,11 +25,6 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 | :---: | :---: |
 | <img src="assets/sample-edit.png" width="460" alt="Sample Edit: 130 BPM and C major, with slice markers on the waveform"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
 
-| Inline Chop |
-| :---: |
-| <img src="assets/sample-chop.png" width="460" alt="Inline Chop controls below the waveform: Manual Chop, Slice Settings, and Auto Slice"> |
-| Place cuts manually or auto-slice without leaving the waveform. |
-
 | Arranger | Mixer |
 | :---: | :---: |
 | <img src="assets/arranger.png" width="460" alt="Arranger: color-coded drum, bass and keys clips across a song"> | <img src="assets/mixer.png" width="460" alt="Mixer: pad channels, faders, pan and master"> |
