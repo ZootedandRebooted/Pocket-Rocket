@@ -49,6 +49,14 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 
 Pocket Rocket is an independent project. It is not affiliated with or endorsed by TRIMUI, Akai Professional, or inMusic.
 
+## Beat FX
+
+Each pad is a track: 128 pad tracks across eight banks of 16, plus instrument tracks.
+
+Choose from 24 original, tempo-synced patterns: tape slowdowns, stutters, gates, reverse, echo, and more. Insert one on a pad, instrument, or Master and adjust Mix, Rate, and Intensity. Henry's nine effects are also included with their original controls.
+
+[![Pocket Rocket Beat FX with all 24 rounded tiles and the Snap Stutter preview](assets/beat-fx.png)](assets/beat-fx.png)
+
 ## Support
 
 Having a problem or found a bug? Email us at [admin@thesoundfactorynj.com](mailto:admin@thesoundfactorynj.com).
