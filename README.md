@@ -10,7 +10,7 @@
 
 ## Make the whole beat on the handheld
 
-- **Chop.** Import your own audio wirelessly, trim and slice it, then send the chops to pads. Start in Sample Edit or choose **Projects → Import Sample**.
+- **Chop.** Import your own audio wirelessly, trim it, place cuts or auto-slice directly on the waveform, then send the chops to pads. Start in Sample Edit or choose **Projects → Import Sample**.
 - **Build.** Draw or record in Grid. Hold **L1** to copy and paste notes, manage sequences, or fill a drum pad with Auto Insert. Play one of 30 factory instruments made by WaveGod.
 - **Arrange and mix.** Place sequences and record drums or instruments directly in Arranger. Tap **L1/R1** to audition, or to record during playback with overdub on. Then mix with faders and effects.
 - **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
@@ -23,7 +23,7 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 
 | Sample Edit | Grid |
 | :---: | :---: |
-| <img src="assets/sample-edit.png" width="460" alt="Sample Edit: waveform, slice and pad controls"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
+| <img src="assets/sample-edit.png" width="460" alt="Sample Edit: 130 BPM and C major, with slice markers on the waveform"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
 
 | Arranger | Mixer |
 | :---: | :---: |
