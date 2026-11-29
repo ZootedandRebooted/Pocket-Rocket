@@ -10,10 +10,10 @@
 
 ## Make the whole beat on the handheld
 
-- **Chop.** Import your own audio over local Wi-Fi, trim and slice it, then send the chops to pads.
+- **Chop.** Import your own audio wirelessly, trim and slice it, then send the chops to pads.
 - **Build.** Draw notes or record them live in Grid. Use Auto Insert for drum patterns or play one of 30 factory instruments made by WaveGod.
 - **Arrange and mix.** Place sequences on a timeline, then shape the track with faders and effects.
-- **Share.** Import, export, share videos, and mirror your screen wirelessly.
+- **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
 
 Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain the app's implementation source.
 
