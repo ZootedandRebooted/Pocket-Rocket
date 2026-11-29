@@ -9,12 +9,12 @@
 
 ## First install
 
-1. Open [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases). When available, choose the named Pocket Rocket for Brick Pro ZIP from Assets. Do not use GitHub’s automatic source archives. Download the matching checksum if you want to verify the transfer.
+1. Open [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases). Choose [Pocket-Rocket-Brick-Pro.zip](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/download/v1.0.0/Pocket-Rocket-Brick-Pro.zip) from Assets. Do not use GitHub’s automatic source archives. Download the matching checksum if you want to verify the transfer.
 2. Unzip the download. You should see a `roms` folder. Copy it to the **root of the SD card**, merging folders. Do not replace the entire card or flash the ZIP.
 3. Safely eject the card, put it back into the Brick Pro, then enter **Ports → Pocket Rocket**.
 4. In **Instruments**, press **Y** to preview a sound and **A** to add it. Or start in **Sample Edit** with one of your own audio files.
 
-## Preview boundaries
+## Compatibility and limits
 
 Keep an untouched copy of older projects. Save any migrated project as a new copy. WAV stems are separate tracks from your Pocket Rocket song, not AI source separation. Procket Share is not included in this Brick Pro download.
 

@@ -6,7 +6,7 @@
 
 **Small machine. Big beats.** A portable beatmaking workstation for the TrimUI Brick Pro, built by WaveGod / TechMasterFlex.
 
-[Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases) · [Color quick-start guide (PDF)](Pocket-Rocket-Quick-Start.pdf) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
+[Release and downloads](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/v1.0.0) · [Color quick-start guide (PDF)](Pocket-Rocket-Quick-Start.pdf) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
 
 ## Make the whole beat on the handheld
 
@@ -41,8 +41,8 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 ## Install
 
 1. **Back up your SD card first.** See the install guide for the tested setup.
-2. On [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases), use the named **Pocket Rocket** ZIP under Assets when available, not GitHub's automatic “Source code” links.
-3. Unzip it. Merge its `roms` folder onto the root of your SD card, without deleting any existing folders. If you're already running Pocket Rocket, keep your current build and project backups rather than overwriting them with this preview.
+2. On [Release and downloads](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/v1.0.0), use the named **Pocket Rocket** ZIP under Assets, not GitHub's automatic “Source code” links.
+3. Unzip it. Merge its `roms` folder onto the root of your SD card, without deleting any existing folders. If you're already running Pocket Rocket, keep your current build and project backups before installing this release.
 4. Safely eject the card, put it back in the Brick Pro, and open **Ports → Pocket Rocket**.
 
 [Read the full install guide](INSTALL.md)
