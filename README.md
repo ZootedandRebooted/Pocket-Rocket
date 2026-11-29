@@ -19,7 +19,7 @@ Pocket Rocket runs its own audio engine. This repository is for the download, do
 
 ## Screenshots
 
-Real Pocket Rocket captures from the Brick Pro, using test and demo projects.
+Pocket Rocket screens from test and demo projects. The QR codes shown are examples, not active sessions.
 
 | Sample Edit | Grid |
 | :---: | :---: |
@@ -29,9 +29,14 @@ Real Pocket Rocket captures from the Brick Pro, using test and demo projects.
 | :---: | :---: |
 | <img src="assets/arranger.png" width="460" alt="Arranger: color-coded drum, bass and keys clips across a song"> | <img src="assets/mixer.png" width="460" alt="Mixer: pad channels, faders, pan and master"> |
 
-| Home menu | Export |
+| Home menu | Export stems wirelessly |
 | :---: | :---: |
 | <img src="assets/menu.png" width="460" alt="Main menu with eight tiles including Instruments and Projects"> | <img src="assets/export.png" width="460" alt="Export screen for stereo WAV and stems"> |
+
+
+| Import wirelessly | Screen share wirelessly |
+| :---: | :---: |
+| <img src="assets/import-wirelessly.png" width="460" alt="Wireless Import setup showing a demo QR code"> | <img src="assets/screen-share-wirelessly.png" width="460" alt="Screen Mirror setup showing a demo QR code"> |
 
 ## Install
 
