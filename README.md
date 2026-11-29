@@ -35,7 +35,7 @@ Real Pocket Rocket captures from the Brick Pro, using test and demo projects.
 
 ## Install
 
-1. **Back up your SD card first.** The preview was tested on a TrimUI Brick Pro running Knulli. This is an app, not firmware.
+1. **Back up your SD card first.** See the install guide for the tested setup.
 2. On [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases), use the named **Pocket Rocket** ZIP under Assets when available, not GitHub's automatic “Source code” links.
 3. Unzip it. Merge its `roms` folder onto the root of your SD card, without deleting any existing folders. If you're already running Pocket Rocket, keep your current build and project backups rather than overwriting them with this preview.
 4. Safely eject the card, put it back in the Brick Pro, and open **Ports → Pocket Rocket**.
