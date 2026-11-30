@@ -10,7 +10,8 @@
 
 ## Make the whole beat on the handheld
 
-- **Chop.** Import your own audio wirelessly, trim it, place cuts or auto-slice directly on the waveform, then send the chops to pads. Start in Sample Edit or choose **Projects → Import Sample**.
+- **Chop.** Import wirelessly from Sample Edit or **Projects → Import Sample**. Trim, mark cuts with **A**, or auto-slice on the waveform. **X** plays the full sample before chopping, then plays from the selected cut to the end. **R2** selects the next slice; **B** stops playback.
+- **Send to pads.** Press **START** to send chops to empty pads in order, looking in the current bank first. The original stays untouched. Press **Y** to choose destinations or confirm a replacement.
 - **Build.** Draw or record in Grid. Hold **L1** to copy and paste notes, manage sequences, or fill a drum pad with Auto Insert. Play one of 30 factory instruments made by WaveGod.
 - **Arrange and mix.** Place sequences and record drums or instruments directly in Arranger. Tap **L1/R1** to audition, or to record during playback with overdub on. Then mix with faders and effects.
 - **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
