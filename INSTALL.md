@@ -12,11 +12,18 @@
 1. Open [Releases](https://github.com/ZootedandRebooted/Pocket-Rocket/releases). Choose [Pocket-Rocket-Brick-Pro.zip](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/download/v1.0.0/Pocket-Rocket-Brick-Pro.zip) from Assets. Do not use GitHub’s automatic source archives. Download the matching checksum if you want to verify the transfer.
 2. Unzip the download. You should see a `roms` folder. Copy it to the **root of the SD card**, merging folders. Do not replace the entire card or flash the ZIP.
 3. Safely eject the card, put it back into the Brick Pro, then enter **Ports → Pocket Rocket**.
-4. In **Instruments**, press **Y** to preview a sound and **A** to add it. Or start in **Sample Edit** with one of your own audio files.
+4. Connect the Brick Pro to Wi-Fi. The main ZIP already includes the wireless updater, with **Automatic updates: On** for new installations. No separate updater download is needed.
+5. In **Instruments**, press **Y** to preview a sound and **A** to add it. Or start in **Sample Edit** with one of your own audio files.
+
+## Automatic updates
+
+Pocket Rocket checks for signed program updates in the background after startup. Once an update is downloaded, reopen the app to apply it. You can check manually in **Settings → Software Update → Check for updates**, or change the Automatic updates preference there. An open music session is not restarted.
 
 ## Updating an existing install
 
-Save and quit Pocket Rocket, then back up your card. Merge the new ZIP’s `roms` folder at the root, replacing only matching Pocket Rocket files. Do not delete the card’s Projects or Samples folders. On the Brick, hold **L1** in Grid or Arranger to see the new controls. Choose **Projects → Import Sample** to import wirelessly.
+If **Settings → Software Update** is already available, use the in-app updater; you do not need the full ZIP again. Older installations without that option can add the small [one-time wireless setup](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/ota-stable), or merge the current full ZIP after saving, quitting and backing up the card. Keep existing Projects, Samples and other user folders.
+
+The current main download includes the new stars and rocket backgrounds and **L1 → Pad Mutes** in both Grid and Arranger. Mutes are saved with your project.
 
 ## Compatibility and limits
 
