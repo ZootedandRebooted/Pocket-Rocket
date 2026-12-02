@@ -2,23 +2,28 @@
   <img src="assets/grid.png" width="720" alt="Pocket Rocket Grid with the four-bar City Lights drum, bass and keys pattern">
 </p>
 
-# Pocket Rocket for Brick Pro
+# Pocket Rocket
 
-**Small machine. Big beats.** A portable beatmaking workstation for the TrimUI Brick Pro, built by WaveGod / TechMasterFlex.
+**Small machine. Big beats.** A portable beatmaking workstation built by WaveGod / TechMasterFlex.
 
 [Release and downloads](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/v1.0.0) · [Color quick-start guide (PDF)](Pocket-Rocket-Quick-Start.pdf) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
 
 ## Make the whole beat on the handheld
 
-- **Chop.** Import wirelessly from Sample Edit or **Projects → Import Sample**. Trim, mark cuts with **A**, or auto-slice on the waveform. **X** plays the full sample before chopping, then plays from the selected cut to the end. **R2** selects the next slice; **B** stops playback.
-- **Send to pads.** Press **START** to send chops to empty pads in order, looking in the current bank first. The original stays untouched. Press **Y** to choose destinations or confirm a replacement.
-- **Build.** Draw or record in Grid. Hold **L1** to copy and paste notes, manage sequences, or fill a drum pad with Auto Insert. Play one of 30 factory instruments made by WaveGod.
-- **Arrange and mix.** Place sequences and record drums or instruments directly in Arranger. Tap **L1/R1** to audition, or to record during playback with overdub on. Then mix with faders and effects.
-- **Share.** Import wirelessly. Export stems wirelessly. Share videos wirelessly. Screen share wirelessly.
+- **Chop.** Import wirelessly, then trim and fade directly on the waveform. Press **A** to set a slice at the cursor or playhead, **X** to hear from the point through the end, or **R2** to select the next chop.
+- **Send to pads.** Press **START** to send new chops to empty pads, or **Y** to review destinations for a new sample. Chops keep a link to the original. Reopen an assigned pad to adjust its boundaries; **Y** shows only its own pad. In Extract, **Mute Group → Auto** groups related chops so they cut each other off.
+- **Build.** Draw or record in Grid. In overdub, press **B** to erase the note under the cursor. **L1 → Clear Pad Notes** works without stopping playback. **Ghost Notes** is also in Grid Options.
+- **Arrange and mix.** Use **L1 → Move Sequence** to reorder sections, or **Show Sequences Only** to hide track lanes. Copy or delete a placement by starting bar; paste only into free space. Repeated placements still share their source notes.
+- **Tighten the timing.** Hold **L1 → Quantize & Swing → Apply to Row**. Grid edits the selected row in the current sequence. Arranger edits that row across placed sequences; repeated placements still share their notes.
+- **Share.** Import samples, export WAV or stems, share videos, and mirror the screen wirelessly.
 
 Pocket Rocket runs its own audio engine. This repository is for the download, documentation, and media; it does not contain Pocket Rocket’s implementation source.
 
 **Screen share wirelessly.** Open Screen Mirror on the Brick and scan the QR code. Tap **Enable audio** in the browser to hear Pocket Rocket playback. The viewer has no microphone access or remote controls.
+
+**Play a Bluetooth MIDI keyboard.** Turn on Bluetooth in Knulli, then open **Bluetooth MIDI** from the workspace options. Pick an instrument track and arm overdub to record notes, including velocity and hold length. The Korg nanoKEY Studio was tested; M-VAVE FM1 hasn’t been verified.
+
+**Resume a beat.** Working-session autosave restores edits after a normal exit without overwriting your named save.
 
 **Name your project.** Choose **Projects → Save**, enter a name, and press **START**. Keep the current name to update it, or enter a different name to keep the original.
 
@@ -28,11 +33,19 @@ Pocket Rocket screens from test and demo projects. The QR codes shown are exampl
 
 | Sample Edit | Grid |
 | :---: | :---: |
-| <img src="assets/sample-edit.png" width="460" alt="Sample Edit: 130 BPM and C major, with slice markers on the waveform"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
+| <img src="assets/sample-edit.png" width="460" alt="Sample Edit: 96 BPM and C major, with editable slice and fade markers"> | <img src="assets/grid.png" width="460" alt="Grid: notes and pads arranged in a sequencer"> |
 
 | Arranger | Mixer |
 | :---: | :---: |
-| <img src="assets/arranger.png" width="460" alt="Arranger: color-coded drum, bass and keys clips across a song"> | <img src="assets/mixer.png" width="460" alt="Mixer: pad channels, faders, pan and master"> |
+| <img src="assets/arranger.png" width="460" alt="Arranger: sequence-only view with Intro and two separately labeled Hook placements"> | <img src="assets/mixer.png" width="460" alt="Mixer: pad channels, faders, pan and master"> |
+
+| Extract with Auto Mute Group | Choose a sequence placement |
+| :---: | :---: |
+| <img src="assets/extract-auto.png" width="460" alt="Four new chops ready to assign with Mute Group Auto"> | <img src="assets/arranger-placements.png" width="460" alt="Delete Sequence Placement distinguishes Hook at bar 5 and bar 9"> |
+
+| Edit an assigned pad | Quantize & Swing |
+| :---: | :---: |
+| <img src="assets/assigned-pad.png" width="460" alt="Assigned chop review shows only its actual destination pad"> | <img src="assets/row-timing.png" width="460" alt="Quantize and Swing options and Apply to Row"> |
 
 | Home menu | Export stems wirelessly |
 | :---: | :---: |
