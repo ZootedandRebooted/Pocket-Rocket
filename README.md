@@ -8,6 +8,14 @@
 
 [Release and downloads](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/v1.0.0) · [Color quick-start guide (PDF)](Pocket-Rocket-Quick-Start.pdf) · [Install guide](INSTALL.md) · [Screenshots](#screenshots)
 
+## Automatic updates included
+
+The main **Pocket-Rocket-Brick-Pro.zip** now includes the wireless updater, the latest rocket backgrounds, and **L1 → Pad Mutes** in Grid and Arranger. New users install that one ZIP; no extra updater setup is needed.
+
+Connect the Brick Pro to Wi-Fi and open Pocket Rocket. **Automatic updates** starts **On** for new installations. Future signed updates download in the background; reopen Pocket Rocket after a download to apply them. You can also use **Settings → Software Update → Check for updates**.
+
+Already installed an older copy without Software Update? Use the small [one-time wireless setup](https://github.com/ZootedandRebooted/Pocket-Rocket/releases/tag/ota-stable). Your projects, samples, recordings and instruments stay on the card.
+
 ## Make the whole beat on the handheld
 
 - **Chop.** Import wirelessly, then trim and fade directly on the waveform. Press **A** to set a slice at the cursor or playhead, **X** to hear from the point through the end, or **R2** to select the next chop.
